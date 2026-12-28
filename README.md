@@ -121,7 +121,7 @@
 - **LeetCode 100 Days Streak Badge (2026)** — Consistent algorithmic problem-solving in DSA.
 - **AWS Certificate & Cloud Deployment** — Hands-on cloud fundamentals and production deployment.
 - **NCC 'B' & 'C' Certificates** — National Cadet Corps leadership, discipline, and teamwork credentials.
-- **Technical Courses:** *DSA with C++*, *Web Development Codex*, *Data Analytics*, and *Developing Soft Skills*.
+- **Technical Courses:** *DSA with C++*, *Web Development*, *Codex*, *Data Analytics*, and *Developing Soft Skills*.
 
 ---
 
